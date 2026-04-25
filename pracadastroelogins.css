@@ -1,0 +1,196 @@
+/* Estilo geral do corpo */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #a93226;
+  color: #333;
+}
+
+/* Container do formulário (se desejar aplicar a classe 'registro-form') */
+/* Pode aplicar ao form usando class="registro-form" */
+.registro-form {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Cada grupo de formulário */
+.form-group {
+  margin-bottom: 25px;
+}
+
+/* Títulos dos grupos */
+.form-group h3 {
+  margin-bottom: 10px;
+  color: #454545;
+  font-size: 1.2em;
+}
+
+/* Labels */
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #555;
+}
+
+/* Inputs de texto e outros */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1em;
+  box-sizing: border-box;
+  transition: border-color 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+select:focus {
+  border-color: #4CAF50;
+  outline: none;
+}
+
+/* Botão de submit */
+button[type="submit"] {
+  background-color: #4CAF50;
+  color: white;
+  padding: 14px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: background-color 0.3s;
+}
+
+button[type="submit"]:hover {
+  background-color: #45a049;
+}
+
+/* Estilo para os links de navegação */
+h2 {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 1.2em;
+}
+
+h2 b {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.teleportePraOutraPagina {
+  display: inline-block;
+  margin-top: 5px;
+  background-color: #4CAF50;
+  color: white !important;
+  padding: 10px 15px;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.teleportePraOutraPagina:hover {
+  background-color: #45a049;
+}
+
+/* Centraliza o texto dos labels */
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #555;
+  text-align: center; /* centraliza o texto do label */
+}
+
+/* Ajusta os inputs para uma largura fixa menor e centraliza o formulário */
+.cadastrocliente {
+  max-width: 500px;
+  margin: 40px auto; /* centraliza o formulário na página */
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* centraliza os elementos dentro do form */
+}
+
+/* Ajusta os inputs para uma largura fixa menor e centraliza o formulário */
+.logincliente {
+  max-width: 500px;
+  margin: 40px auto; /* centraliza o formulário na página */
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* centraliza os elementos dentro do form */
+}
+
+/* Ajusta os inputs para uma largura fixa menor e centraliza o formulário */
+.LoginDoAdm {
+  max-width: 500px;
+  margin: 40px auto; /* centraliza o formulário na página */
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* centraliza os elementos dentro do form */
+}
+/* Ajusta os inputs para uma largura fixa menor e centraliza o formulário */
+.cadastrofuncionarai {
+  max-width: 500px;
+  margin: 40px auto; /* centraliza o formulário na página */
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* centraliza os elementos dentro do form */
+}
+
+.caddoadm {
+  max-width: 500px;
+  margin: 40px auto; /* centraliza o formulário na página */
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* centraliza os elementos dentro do form */
+}
+/* Inputs de texto e outros, com largura menor */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select {
+  width: 300px; /* largura mais curta */
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1em;
+  box-sizing: border-box;
+  transition: border-color 0.3s;
+  margin-bottom: 10px; /* adiciona espaçamento entre inputs */
+}
+
+/* Opcional: centralizar títulos e botões dentro do form */
+h3, button {
+  text-align: center;
+  width: 100%;
+}

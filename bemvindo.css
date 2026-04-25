@@ -1,0 +1,116 @@
+body {
+  font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Navbar styles */
+.navbar {
+  background-color: #333;
+  overflow: hidden;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 10px 20px;
+}
+img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+.navbar .nav-link {
+  color: #ffd15c;
+  padding: 14px 20px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+.navbar .nav-link:hover {
+  background-color: #ddd;
+  color: black;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #c79639;
+    font-style: italic
+}
+
+h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #454545;
+}
+
+p {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #454545;
+}
+
+/* Separate login link style */
+.nav-login {
+  margin-left: auto;
+  background-color: #4CAF50;
+  color: white;
+  padding: 14px 20px;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.nav-login:hover {
+  background-color: #45a049;
+}
+
+/* Header */
+.header {
+  padding: 80px;
+  text-align: center;
+  background: #a93226;
+  color: white;
+}
+.header h1 {
+  font-size: 40px;
+}
+
+/* Content layout */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+}
+.side {
+  flex: 30%;
+  background-color: #f1f1f1;
+  padding: 20px;
+}
+.main {
+  flex: 70%;
+  background-color: white;
+  padding: 20px;
+}
+
+
+
+.socialrecdes-img {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+}
+footer h3 {
+  color: #454545;
+  font-size: 1.8em;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  padding: 10px 20px;
+  background-color: #d3d6cb;
+  text-align: center;
+  display: block;
+  width: 100%;
+}
+
+footer p {
+  margin: 5px 0;
+  font-size: 1em;
+  color: #333;
+  text-align: center;
+}
